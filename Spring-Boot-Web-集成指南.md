@@ -15,3 +15,5 @@ kitty-spring-cloud-starter-web 在 spring-boot-starter-web 的基础上进行了
 ```
 
 启动项目，然后访问你的REST API。可以在 Cat 的控制台看到 URL 的监控信息。
+
+![](https://raw.githubusercontent.com/wiki/yinjihuan/kitty/cat_console_url.png)
