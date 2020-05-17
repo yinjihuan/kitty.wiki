@@ -17,3 +17,11 @@ kitty-spring-cloud-starter-web 在 spring-boot-starter-web 的基础上进行了
 启动项目，然后访问你的REST API。可以在 Cat 的控制台看到 URL 的监控信息。
 
 ![](https://raw.githubusercontent.com/wiki/yinjihuan/kitty/cat_console_url.png)
+
+点击URL进去可以看到具体的URL信息。
+
+![](https://raw.githubusercontent.com/wiki/yinjihuan/kitty/cat_console_url_detail.png)
+
+再进一步可以看到整个URL的信息，比如数据库的查询，缓存的操作，Http的调用等。后端同学在优化性能的时候就直接从URL下手可以将整个请求的链路耗时的情况都分析清楚。
+
+![](https://raw.githubusercontent.com/wiki/yinjihuan/kitty/cat_console_url_etime.png)
