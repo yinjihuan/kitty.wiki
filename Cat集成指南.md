@@ -8,7 +8,7 @@ Kitty中对Cat封装了一层，在使用的时候直接依赖kitty-spring-cloud
  <dependency>
        <groupId>com.cxytiandi</groupId>
        <artifactId>kitty-spring-cloud-starter-cat</artifactId>
-       <version>1.0</version>
+       <version>Kitty Version</version>
  </dependency>
 ```
 
