@@ -10,6 +10,15 @@
  </dependency>
 ```
 
+直接使用StringRedisTemplate：
+
+```
+@Autowired
+private StringRedisTemplate stringRedisTemplate;
+
+stringRedisTemplate.opsForValue().set("name", "yinjihuan");
+```
+
 Cat中可以看到Redis信息。
 
 ![](https://raw.githubusercontent.com/wiki/yinjihuan/kitty/cat_console_redis.png)
